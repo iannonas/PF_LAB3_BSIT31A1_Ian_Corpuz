@@ -1,0 +1,8 @@
+# Ignore Visual Studio temporary files, build results, and sensitive files
+
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.vsidx
